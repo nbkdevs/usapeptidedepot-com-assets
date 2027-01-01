@@ -1,0 +1,13 @@
+[package]
+name = "coa_lot_verifier"
+version = "1.0.0"
+edition = "2021"
+description = "Analytical laboratory Certificate of Analysis (COA) validator: CAS check digits, HPLC purity grading, and MS ppm error."
+license = "MIT"
+homepage = "https://www.usapeptidedepot.com/coa-database"
+repository = "https://github.com/nbkdevs/coa-lot-verifier"
+readme = "README.md"
+keywords = ["chemistry", "coa", "hplc", "cas", "laboratory"]
+categories = ["science"]
+
+[dependencies]

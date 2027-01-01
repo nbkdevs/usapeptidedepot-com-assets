@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><title>Cold-Chain Vial Storage Log</title>
+  <style>
+    body { width:350px; margin:0; padding:14px; font-family:system-ui,sans-serif; background:#0b1220; color:#e2e8f0; }
+    h2 { margin:0 0 8px; font-size:1rem; color:#38bdf8; }
+    select, textarea, button { width:100%; box-sizing:border-box; padding:7px; border-radius:6px; border:1px solid #334155; background:#152238; color:#fff; margin-top:6px; font-size:0.85rem; }
+    button { background:#0284c7; border:none; font-weight:600; cursor:pointer; }
+    .res { margin-top:10px; padding:10px; background:#152238; border-radius:8px; font-size:0.82rem; line-height:1.5; }
+    .disc { margin-top:8px; font-size:0.72rem; color:#94a3b8; }
+  </style>
+</head>
+<body>
+  <h2>Cold-Chain Vial Storage Log</h2>
+  <select id="band">
+    <option value="refrigerated_stock">Refrigerated Stock (2 to 8 °C)</option>
+    <option value="lyophilized_freezer">Lyophilized Freezer (-25 to -15 °C)</option>
+    <option value="ambient_transit">Ambient Transit (15 to 25 °C)</option>
+  </select>
+  <textarea id="rows" rows="3">4.2,12&#10;5.1,8&#10;9.4,2</textarea>
+  <button id="eval">Check Excursions</button>
+  <div class="res" id="out"></div>
+  <div class="disc">For laboratory research use only. Not medical advice.</div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

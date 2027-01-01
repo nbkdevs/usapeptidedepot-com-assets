@@ -1,0 +1,81 @@
+{
+  "manifest_version": 3,
+  "name": "Sage Lab Bench",
+  "version": "1.0.0",
+  "description": "A calm sage and deep-teal browser theme inspired by clean analytical laboratories, with a subtle molecular pattern.",
+  "homepage_url": "https://www.usapeptidedepot.com/",
+  "icons": {
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp.png"
+    },
+    "colors": {
+      "frame": [
+        24,
+        91,
+        94
+      ],
+      "frame_inactive": [
+        77,
+        122,
+        122
+      ],
+      "toolbar": [
+        240,
+        247,
+        245
+      ],
+      "toolbar_text": [
+        29,
+        55,
+        55
+      ],
+      "tab_text": [
+        29,
+        55,
+        55
+      ],
+      "tab_background_text": [
+        255,
+        255,
+        255
+      ],
+      "background_tab": [
+        45,
+        105,
+        107
+      ],
+      "bookmark_text": [
+        29,
+        55,
+        55
+      ],
+      "ntp_background": [
+        225,
+        237,
+        235
+      ],
+      "ntp_text": [
+        29,
+        55,
+        55
+      ],
+      "ntp_link": [
+        20,
+        105,
+        111
+      ],
+      "button_background": [
+        240,
+        247,
+        245
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

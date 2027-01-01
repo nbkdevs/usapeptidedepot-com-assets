@@ -1,0 +1,21 @@
+{
+  "name": "usapd/coldchain-vial-tracker",
+  "description": "Laboratory cold-chain temperature excursion checker and vial stability log for -20C and 2-8C storage.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.usapeptidedepot.com/quality-standards",
+  "authors": [
+    {
+      "name": "NBK Devs",
+      "email": "nbkdevs@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Usapd\\ColdchainVialTracker\\": "packages/packagist/src/"
+    }
+  }
+}

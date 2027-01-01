@@ -1,0 +1,57 @@
+{
+  "github": {
+    "lab-molarity-calc": {
+      "ok": true,
+      "http": 201,
+      "url": "https://github.com/nbkdevs/lab-molarity-calc"
+    }
+  },
+  "cli": {
+    "go": {
+      "ok": true,
+      "url": "https://pkg.go.dev/github.com/nbkdevs/lab-molarity-calc",
+      "out": "github.com/nbkdevs/lab-molarity-calc v1.0.0"
+    },
+    "npm": {
+      "ok": true,
+      "url": "https://www.npmjs.com/package/lab-molarity-calc",
+      "out": "2-SkrTaA2fdAQeJ[...]w0zth9RI+JvkQ==\nnpm notice total files: 6\nnpm notice\nnpm notice Publishing to https://registry.npmjs.org/ with tag latest and public access\nnpm notice Your package is being processed and may take a few minutes to become available."
+    },
+    "pypi": {
+      "ok": true,
+      "url": "https://pypi.org/project/lab-molarity-calc/",
+      "out": "e-any.whl\n100% \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 7.9/7.9 kB \u2022 00:00 \u2022 ?\n\nUploading lab_molarity_calc-1.0.0.tar.gz\n100% \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 7.1/7.1 kB \u2022 00:00 \u2022 ?\n\n\nView at:\nhttps://pypi.org/project/lab-molarity-calc/1.0.0/"
+    },
+    "crates": {
+      "ok": true,
+      "url": "https://crates.io/crates/coa_lot_verifier",
+      "out": "0.0 to registry `crates-io`\nnote: waiting for `coa_lot_verifier v1.0.0` to be available at registry `crates-io`.\nYou may press ctrl-c to skip waiting; the crate should be available shortly.\n   Published coa_lot_verifier v1.0.0 at registry `crates-io`"
+    },
+    "pub": {
+      "ok": true,
+      "url": "https://pub.dev/packages/coa_lot_verifier",
+      "out": "oa_lot_verifier_test.dart (<1 KB)\n\nTotal compressed archive size: 2 KB.\nUploading...\nMessage from server: Successfully uploaded https://pub.dev/packages/coa_lot_verifier version 1.0.0, it may take up-to 10 minutes before the new version is available."
+    },
+    "rubygems": {
+      "ok": true,
+      "url": "https://rubygems.org/gems/coldchain_vial_tracker",
+      "out": "You are already signed in on RubyGems.org.\nPushing gem to https://rubygems.org...\nSuccessfully registered gem: coldchain_vial_tracker (1.0.0)"
+    },
+    "docker": {
+      "ok": true,
+      "url": "https://hub.docker.com/r/iamnazzal/coldchain-vial-tracker",
+      "readme_http": 200,
+      "out": "4 sha256:70d8cde609e62e667ae51113eab5b3f7bd03f3ca9fe60a6999699eca769f5095\nbuilt arm64 sha256:9901a91bbaffcdbef4a11075dd1d431b02a8c8d55ade9147b93762ea64c0f917\npushed iamnazzal/coldchain-vial-tracker:1.0.0\npushed iamnazzal/coldchain-vial-tracker:latest"
+    },
+    "hf": {
+      "ok": false,
+      "url": "https://huggingface.co/spaces/iamnazzal/vial-dilution-bench",
+      "out": "Invalid metadata in README.md.\n- \"colorTo\" must be one of [red, yellow, green, blue, indigo, purple, pink, gray]"
+    },
+    "clawhub": {
+      "ok": true,
+      "url": "https://clawhub.ai/nbkdevs/skills/lab-reagent-qa-skill",
+      "out": "- Preparing lab-reagent-qa-skill@1.0.0\n\u2714 OK. Published lab-reagent-qa-skill@1.0.0 (k972wrs2xn04370j7j491y28jn8n50xw)"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+name: coa_lot_verifier
+description: Analytical lab COA verifier for CAS check digits, HPLC purity grading, and MS ppm error.
+version: 1.0.0
+homepage: https://www.usapeptidedepot.com/coa-database
+repository: https://github.com/nbkdevs/coa-lot-verifier
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.25.0

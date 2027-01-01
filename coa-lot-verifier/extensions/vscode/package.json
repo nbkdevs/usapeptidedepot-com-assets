@@ -1,0 +1,35 @@
+{
+  "name": "coa-lot-verifier",
+  "displayName": "COA Lot & HPLC Purity Verifier",
+  "description": "Validate CAS Registry Number check digits, grade HPLC purity, and compute MS ppm mass error inside VS Code.",
+  "version": "1.0.0",
+  "publisher": "nbkdevs",
+  "license": "MIT",
+  "homepage": "https://www.usapeptidedepot.com/coa-database",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/coa-lot-verifier.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Data Science"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "icon": "icon.png",
+  "contributes": {
+    "commands": [
+      {
+        "command": "coaLotVerifier.validateCas",
+        "title": "COA Verifier: Validate CAS Number"
+      },
+      {
+        "command": "coaLotVerifier.calcMsPpm",
+        "title": "COA Verifier: Calculate MS Mass Error (ppm)"
+      }
+    ]
+  }
+}

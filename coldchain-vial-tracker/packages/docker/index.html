@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cold-Chain Vial Storage &amp; Stability Log</title>
+  <style>
+    body { margin:0; font-family:system-ui,sans-serif; background:#0b1220; color:#e2e8f0; padding:24px; }
+    .wrap { max-width:760px; margin:0 auto; }
+    .card { background:#152238; padding:18px; border-radius:12px; margin-top:16px; }
+    select, textarea, button { width:100%; padding:10px; border-radius:8px; border:1px solid #334155; background:#0b1220; color:#fff; margin-top:8px; font-family:inherit; }
+    button { background:#0284c7; border:none; font-weight:600; cursor:pointer; }
+    a { color:#38bdf8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Cold-Chain Vial Storage &amp; Stability Log</h1>
+    <p>Evaluate laboratory freezer (-20 °C) and refrigerator (2–8 °C) temperature logs for thermal excursions.</p>
+    <div class="card">
+      <label>Storage Band<select id="band"><option value="refrigerated_stock">Refrigerated Stock (2 to 8 °C)</option><option value="lyophilized_freezer">Lyophilized Freezer (-25 to -15 °C)</option><option value="ambient_transit">Ambient Transit (15 to 25 °C)</option></select></label>
+      <label>Temperature Readings (CSV lines: tempC,hours)<textarea id="rows" rows="4">4.2,12&#10;5.1,8&#10;9.4,2</textarea></label>
+      <button id="run">Evaluate Log</button>
+      <pre id="out" style="margin-top:12px;white-space:pre-wrap;"></pre>
+    </div>
+    <p style="margin-top:18px;font-size:0.85rem;color:#94a3b8;">For laboratory research use only. Not medical advice. · Reference: <a href="https://www.usapeptidedepot.com/quality-standards" target="_blank" rel="noopener">peptide quality standards</a></p>
+  </div>
+  <script type="module">
+    import { evaluateLog } from "./core.js";
+    const run = () => {
+      const band = document.getElementById("band").value;
+      const readings = document.getElementById("rows").value.trim().split(/\r?\n/).filter(Boolean).map(l => { const [t, h] = l.split(",").map(Number); return { tempC: t, hours: h }; });
+      document.getElementById("out").textContent = JSON.stringify(evaluateLog(band, readings), null, 2);
+    };
+    document.getElementById("run").addEventListener("click", run);
+    run();
+  </script>
+</body>
+</html>
